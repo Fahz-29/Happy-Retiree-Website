@@ -1,0 +1,96 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Bogart, Bogart;
+    display: flex;
+    height: 100vh;
+}
+
+.left {
+    background-color: #ebffd0;
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: rgb(0, 0, 0);
+    text-align: center;
+    padding: 20px;
+}
+.welcome {
+    margin-bottom: 80px; /* ระยะห่างระหว่างข้อความ 'WELCOME TO' และโลโก้ */
+}
+
+.welcome h2 {
+    font-family: 'Montserrat',  sans-serif; /* ใช้ฟอนต์ Roboto */
+    font-size: 20px; /* ขนาดตัวอักษรของ 'WELCOME TO' */
+    margin: 0; /* ลดระยะห่างโดยค่าเริ่มต้น */
+}
+
+.logo {
+    margin-bottom: -40px; /* ระยะห่างระหว่างโลโก้และข้อความ */
+    margin-top: -80px; /* แก้ไขหน่วยเป็น px */
+}
+
+.logo img {
+    max-width: 250px; /* ขยายขนาดของโลโก้ให้ใหญ่ขึ้น */
+    height: auto; /* ให้ความสูงปรับตามอัตราส่วนของโลโก้ */
+}
+
+.right {
+    width: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.right img {
+    width: 100%;
+    height: 100vh; /* ทำให้ภาพสูงเต็มหน้าจอ */
+    object-fit: cover; /* ครอบคลุมพื้นที่โดยไม่บิดเบี้ยว */
+}
+
+h1 {
+    font-size: 40px; /* ขนาดตัวอักษรสำหรับภาษาอังกฤษ */
+}
+
+p {
+    font-size: 30px; /* ขนาดตัวอักษรสำหรับภาษาไทย */
+    margin-top: -20px; /* ขยับข้อความภาษาไทยขึ้นไปใกล้กับภาษาอังกฤษ */
+}
+
+a {
+    text-decoration: none; /* เอาเส้นใต้ลิงก์ออก */
+}
+
+.buttons a {
+    font-family: 'Montserrat',  sans-serif; /* ใช้ฟอนต์ Roboto */
+    font-size: 16px; /* ขนาดตัวอักษรของปุ่ม */
+    padding: 10px 20px; /* ระยะห่างภายในปุ่ม */
+    border: none;
+    border-radius: 5px; /* มุมโค้งของปุ่ม */
+    cursor: pointer;
+    margin: 5px; /* ระยะห่างระหว่างปุ่ม */
+    transition: background-color 0.3s ease; /* การเปลี่ยนแปลงสีพื้นหลังเมื่อ hover */
+    display: inline-block; /* ให้ลิงก์ทำงานเหมือนปุ่ม */
+    text-align: center; /* จัดข้อความให้อยู่กลาง */
+}
+
+.btn-login {
+    background-color: #c1ff72; /* สีพื้นหลังของปุ่ม LOGIN */
+    color: rgb(0, 0, 0); /* สีตัวอักษรของปุ่ม LOGIN */
+}
+
+.btn-login:hover {
+    background-color: #c1ff72; /* สีพื้นหลังเมื่อ hover บนปุ่ม LOGIN */
+}
+
+.btn-register {
+    background-color: #c1ff72; /* สีพื้นหลังของปุ่ม REGISTER */
+    color: rgb(0, 0, 0); /* สีตัวอักษรของปุ่ม REGISTER */
+}
+
+.btn-register:hover {
+    background-color: #c1ff72; /* สีพื้นหลังเมื่อ hover บนปุ่ม REGISTER */
+}
+

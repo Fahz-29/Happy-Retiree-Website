@@ -1,0 +1,372 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif; /* Removed the Thai text */
+}
+
+.navbar {
+    display: flex;
+    align-items: center; /* Center items vertically */
+    background-color: #cfeea6; /* Background color */
+    padding: 10px 20px; /* Padding on the top/bottom and left/right */
+    position: sticky;  /* ทำให้ navbar เป็นแบบ sticky */
+    top: 0;  /* กำหนดให้อยู่ติดกับขอบบน */
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    margin-right: auto; /* Keep the logo on the left */
+}
+
+.logo img {
+    width: 60px;
+    height: 60px;
+    margin-right: 10px;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    justify-content: center; /* Center nav items */
+    flex-grow: 1; /* Allow nav links to grow and take up available space */
+}
+
+.nav-links li {
+    position: relative; /* Necessary for dropdown functionality */
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+    font-size: 16px;
+    padding: 10px 15px;
+}
+
+.nav-links li:hover .dropdown {
+    display: block; /* Show dropdown on hover */
+}
+
+.dropdown {
+    display: none;
+    position: absolute;
+    background-color: #91d0ca;
+    box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.1);
+    z-index: 1;
+    list-style: none;
+    padding: 10px 0;
+    min-width: 150px;
+    right: 0; /* Align dropdown to the right */
+}
+
+.dropdown li {
+    text-align: left;
+}
+
+.dropdown a {
+    padding: 10px 15px;
+    display: block;
+    color: black;
+}
+
+.dropdown a:hover {
+    background-color: #f0f0f0;
+}
+
+.user-profile {
+    display: flex;
+    align-items: center; /* Center profile items vertically */
+    margin-left: auto; /* Push user profile to the right */
+}
+
+.user-profile img {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%; /* Changed to 50% for a circular shape */
+}
+
+.Setting {
+    display: flex;
+    align-items: center; /* Center settings items vertically */
+    margin-left: 25px; /* Further increased space between user profile and settings */
+}
+
+.Setting img {
+    width: 25px;
+    height: 25px;
+    border-radius: 50%; /* Keep this at 50% for a circular shape */
+}
+
+.Setting {
+    position: relative;
+    display: inline-block; /* Ensure the settings icon is treated as inline-block */
+}
+
+.dropdown {
+    display: none; /* Hide the dropdown by default */
+    position: absolute;
+    top: 110%; /* Adjust as needed for spacing */
+    left: 50%; /* Center the dropdown */
+    transform: translateX(-90%); /* Adjust to center */
+    z-index: 1000; /* Ensure it appears above other elements */
+}
+
+.Setting:hover .dropdown {
+    display: block; /* Show dropdown on hover */
+}
+
+/* Remove underline from links */
+.dropdown li a {
+    text-decoration: none; /* Remove underline */
+    display: block; /* Make the entire area clickable */
+    padding: 10px 10px; /* Add padding for better click area */
+}
+
+
+
+/* contact */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f0f0f0;
+}
+
+.about-section {
+    text-align: center;
+    margin: 0px auto;
+}
+
+.header-banner {
+    background-color: #2b877d;
+    color: white;
+    padding: 30px 0;
+}
+
+.header-banner h1 {
+    font-size: 36px;
+    font-weight: bold;
+}
+
+.about-content {
+    background-color: white;
+    padding: 60px;
+    margin: 20px auto;
+    width: 80%;
+    border-radius: 10px;
+    box-shadow: 0px 8px 16px rgb(255, 252, 252);
+}
+
+
+/* CSS สำหรับการจัดหน้า */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f5;
+}
+
+.container {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    max-width: 1200px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+.about-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 20px;
+    background-color: #f9f9f9; /* Light background color */
+}
+
+.section-left {
+    flex: 1; /* Takes up available space */
+    padding: 20px;
+    justify-content: space-between;
+}
+
+.section-left .logo {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.section-left .logo img {
+    width: 100px; /* Logo size */
+    height: 100px; 
+    margin-right: 10px;
+}
+
+.section-left h1 {
+    font-size: 24px; /* Title font size */
+    margin: 0;
+}
+
+.section-left p {
+    font-size: 16px; /* Subheading font size */
+    color: #555; /* Subheading color */
+}
+
+.contact-info p {
+    display: flex;        /* จัดให้อยู่ในแนวเดียวกัน */
+    align-items: center;  /* ทำให้ไอคอนและข้อความอยู่ในแนวกลางกัน */
+    margin: 15px 0;        /* ระยะห่างระหว่างบรรทัด */
+    justify-content: flex-start; /* จัดข้อความไปทางด้านซ้าย */
+    text-align: left;     /* จัดชิดซ้ายทั้งหมด */
+}
+
+.contact-info img {
+    width: 40px; /* Adjust width as needed */
+    height: 40px; /* Maintain aspect ratio */
+    margin-right: 10px; /* Space between icon and text */
+}
+
+.social-icons {
+    display: flex;           /* ใช้ Flexbox สำหรับการจัดเรียง */
+    justify-content: flex-end; /* จัดให้อยู่ทางขวา */
+    margin-top: 20px;        /* เพิ่มระยะห่างด้านบนถ้าจำเป็น */
+
+}
+
+.social-icons a {
+    margin-right: 10px;
+}
+
+.section-right {
+    flex: 1; /* Takes up available space */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.section-right img {
+    max-width: 100%; /* Responsive image */
+    height: auto;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+        align-items: center;
+        padding: 10px;
+    }
+
+    .section-left, .section-right {
+        width: 100%;
+        text-align: center;
+    }
+
+    .section-right img {
+        max-width: 90%;
+        margin-top: 20px;
+    }
+
+    .logo img {
+        max-width: 100px;
+    }
+
+    .contact-info p {
+        font-size: 1rem;
+    }
+
+    .social-icons {
+        margin-top: 10px;
+    }
+}
+
+.header-banner {
+    text-align: center;
+    background-color: #2b877d;
+    padding: 20px 0;
+    margin-bottom: 30px;
+}
+
+.header-banner h1 {
+    font-size: 36px;
+    color: #ffffff;
+}
+
+
+/* footer */
+.footer {
+    background-color: #1d2d11; /* สีพื้นหลังเขียวเข้ม */
+    color: white;
+    padding: 30px 0;
+    font-family: 'Tahoma', sans-serif;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 100%; /* เปลี่ยนเป็น 100% เพื่อให้ขยายเต็มความกว้าง */
+    padding: 0 20px; /* กำหนด padding ซ้าย-ขวาใหม่ ถ้าต้องการ */
+}
+
+.footer-left {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start; 
+    margin-left: 0; /* แน่ใจว่าไม่มี margin ซ้าย */
+    padding-left: 15px; /* แน่ใจว่าไม่มี padding ซ้าย */
+}
+
+
+.footer-left-text {
+    display: flex;
+    flex-direction: column; /* จัดข้อความในแนวตั้ง */
+}
+
+.footer-logo {
+    max-width: 70px;
+    height: auto;
+    margin-right: 15px; /* ระยะห่างระหว่างโลโก้กับข้อความ */
+}
+
+.footer-left h3, .footer-left p {
+    margin: 0;
+}
+
+.social-icons a {
+    margin: 0 12px;
+}
+
+.social-icons img {
+    width: 30px;
+    height: 30px;
+}
+
+.footer-bottom {
+    text-align: left;
+    margin-top: 5px; /* ระยะห่างด้านบน */
+    font-size: 0.9rem;
+    padding: 10px 1; /* เพิ่ม padding ด้านบน-ล่างถ้าต้องการ */
+}
+

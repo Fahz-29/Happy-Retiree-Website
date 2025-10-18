@@ -1,0 +1,102 @@
+/* ตั้งค่าเริ่มต้นสำหรับ body */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Arial', sans-serif;
+    background-color: #ebffd0; /* สีพื้นหลังเขียวอ่อน */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* การตั้งค่าสำหรับกล่องล็อกอิน */
+.login-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+}
+
+.login-box {
+    background-color: white;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    width: 350px;
+}
+
+/* การตั้งค่ารูปภาพโลโก้ */
+.logo {
+    width: 80px;
+    height: 80px;
+    margin-bottom: 20px;
+}
+
+/* การตั้งค่าชื่อหัวข้อ */
+h1 {
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+/* การตั้งค่าสำหรับฟอร์ม */
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    margin-bottom: 5px;
+    font-size: 14px;
+    text-align: left;
+}
+
+input[type="text"], input[type="password"] {
+    padding: 10px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    background-color: #f0f0f0;
+    font-size: 14px;
+    outline: none;
+}
+
+input[type="text"]:focus, input[type="password"]:focus {
+    border: 2px solid #a259ff; /* สีขอบเมื่อโฟกัส */
+}
+
+/* การตั้งค่าสำหรับปุ่มล็อกอิน */
+.login-btn {
+    background-color: #84c67e; /* สีเขียวปุ่ม */
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-bottom: 10px;
+}
+
+.login-btn:hover {
+    background-color: #6da566; /* สีเขียวเข้มเมื่อ hover */
+}
+
+/* ลิงก์สำหรับ Forgot Password และ Signup */
+.forgot-password, .signup {
+    font-size: 12px;
+    color: #000;
+    text-decoration: none;
+    display: block;
+    margin-top: 10px;
+}
+
+.signup {
+    margin-top: 5px;
+}
+
+.signup:hover, .forgot-password:hover {
+    text-decoration: underline;
+}
+

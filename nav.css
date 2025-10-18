@@ -1,0 +1,129 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif; /* Removed the Thai text */
+}
+
+.navbar {
+    display: flex;
+    align-items: center; /* Center items vertically */
+    background-color: #cfeea6; /* Background color */
+    padding: 10px 20px; /* Padding on the top/bottom and left/right */
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    margin-right: auto; /* Keep the logo on the left */
+}
+
+.logo img {
+    width: 60px;
+    height: 60px;
+    margin-right: 10px;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    justify-content: center; /* Center nav items */
+    flex-grow: 1; /* Allow nav links to grow and take up available space */
+}
+
+.nav-links li {
+    position: relative; /* Necessary for dropdown functionality */
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+    font-size: 16px;
+    padding: 10px 15px;
+}
+
+.nav-links li:hover .dropdown {
+    display: block; /* Show dropdown on hover */
+}
+
+.dropdown {
+    display: none;
+    position: absolute;
+    background-color: #91d0ca;
+    box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.1);
+    z-index: 1;
+    list-style: none;
+    padding: 10px 0;
+    min-width: 150px;
+    right: 0; /* Align dropdown to the right */
+}
+
+.dropdown li {
+    text-align: left;
+}
+
+.dropdown a {
+    padding: 10px 15px;
+    display: block;
+    color: black;
+}
+
+.dropdown a:hover {
+    background-color: #f0f0f0;
+}
+
+.user-profile {
+    display: flex;
+    align-items: center; /* Center profile items vertically */
+    margin-left: auto; /* Push user profile to the right */
+}
+
+.user-profile img {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%; /* Changed to 50% for a circular shape */
+}
+
+.Setting {
+    display: flex;
+    align-items: center; /* Center settings items vertically */
+    margin-left: 25px; /* Further increased space between user profile and settings */
+}
+
+.Setting img {
+    width: 25px;
+    height: 25px;
+    border-radius: 50%; /* Keep this at 50% for a circular shape */
+}
+
+.Setting {
+    position: relative;
+    display: inline-block; /* Ensure the settings icon is treated as inline-block */
+}
+
+.dropdown {
+    display: none; /* Hide the dropdown by default */
+    position: absolute;
+    top: 110%; /* Adjust as needed for spacing */
+    left: 50%; /* Center the dropdown */
+    transform: translateX(-90%); /* Adjust to center */
+    z-index: 1000; /* Ensure it appears above other elements */
+}
+
+.Setting:hover .dropdown {
+    display: block; /* Show dropdown on hover */
+}
+
+/* Remove underline from links */
+.dropdown li a {
+    text-decoration: none; /* Remove underline */
+    display: block; /* Make the entire area clickable */
+    padding: 10px 10px; /* Add padding for better click area */
+}
+
+
+

@@ -1,0 +1,229 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif; /* Removed the Thai text */
+}
+
+.navbar {
+    display: flex;
+    align-items: center; /* จัดแนวกลางแนวตั้ง */
+    background-color: #cfeea6; /* พื้นหลังของ navbar */
+    padding: 10px 20px; /* กำหนด padding บน-ล่าง และ ซ้าย-ขวา */
+    position: sticky;  /* ทำให้ navbar เป็นแบบ sticky */
+    top: 0;  /* กำหนดให้อยู่ติดกับขอบบน */
+    z-index: 1000; /* กำหนด z-index เพื่อให้แน่ใจว่า navbar จะอยู่ด้านบนของเนื้อหา */
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    margin-right: auto; /* Keep the logo on the left */
+}
+
+.logo img {
+    width: 60px;
+    height: 60px;
+    margin-right: 10px;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    justify-content: center; /* Center nav items */
+    flex-grow: 1; /* Allow nav links to grow and take up available space */
+}
+
+.nav-links li {
+    position: relative; /* Necessary for dropdown functionality */
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+    font-size: 16px;
+    padding: 10px 15px;
+}
+
+.nav-links li:hover .dropdown {
+    display: block; /* Show dropdown on hover */
+}
+
+.dropdown {
+    display: none;
+    position: absolute;
+    background-color: #91d0ca;
+    box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.1);
+    z-index: 1;
+    list-style: none;
+    padding: 10px 0;
+    min-width: 150px;
+    right: 0; /* Align dropdown to the right */
+}
+
+.dropdown li {
+    text-align: left;
+}
+
+.dropdown a {
+    padding: 10px 15px;
+    display: block;
+    color: black;
+}
+
+.dropdown a:hover {
+    background-color: #f0f0f0;
+}
+
+.user-profile {
+    display: flex;
+    align-items: center; /* Center profile items vertically */
+    margin-left: auto; /* Push user profile to the right */
+}
+
+.user-profile img {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%; /* Changed to 50% for a circular shape */
+}
+
+.Setting {
+    display: flex;
+    align-items: center; /* Center settings items vertically */
+    margin-left: 25px; /* Further increased space between user profile and settings */
+}
+
+.Setting img {
+    width: 25px;
+    height: 25px;
+    border-radius: 50%; /* Keep this at 50% for a circular shape */
+}
+
+
+
+/* aboutme */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f0f0f0;
+}
+
+.about-section {
+    text-align: center;
+    margin: 0px auto;
+}
+
+.header-banner {
+    background-color: #2b877d;
+    color: white;
+    padding: 30px 0;
+}
+
+.header-banner h1 {
+    font-size: 36px;
+    font-weight: bold;
+}
+
+.about-content {
+    background-color: white;
+    padding: 60px;
+    margin: 20px auto;
+    width: 80%;
+    border-radius: 10px;
+    box-shadow: 0px 8px 16px rgb(255, 252, 252);
+}
+
+.about-logo {
+    width: 230px;
+    height: 230px;
+    margin-bottom: 20px;
+}
+
+.about-content p {
+    font-size: 18px;
+    line-height: 1.6;
+    color: #333;
+    margin: 20px 0;
+}
+
+@media (max-width: 768px) {
+    .about-content {
+        width: 90%;
+        padding: 20px;
+    }
+
+    .header-banner h1 {
+        font-size: 28px;
+    }
+
+    .about-content p {
+        font-size: 16px;
+    }
+}
+
+
+/* footer */
+.footer {
+    background-color: #1d2d11; /* สีพื้นหลังเขียวเข้ม */
+    color: white;
+    padding: 30px 0;
+    font-family: 'Tahoma', sans-serif;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 100%; /* เปลี่ยนเป็น 100% เพื่อให้ขยายเต็มความกว้าง */
+    padding: 0 20px; /* กำหนด padding ซ้าย-ขวาใหม่ ถ้าต้องการ */
+}
+
+.footer-left {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start; 
+    margin-left: 0; /* แน่ใจว่าไม่มี margin ซ้าย */
+    padding-left: 15px; /* แน่ใจว่าไม่มี padding ซ้าย */
+}
+
+
+.footer-left-text {
+    display: flex;
+    flex-direction: column; /* จัดข้อความในแนวตั้ง */
+}
+
+.footer-logo {
+    max-width: 70px;
+    height: auto;
+    margin-right: 15px; /* ระยะห่างระหว่างโลโก้กับข้อความ */
+}
+
+.footer-left h3, .footer-left p {
+    margin: 0;
+}
+
+.social-icons a {
+    margin: 0 12px;
+}
+
+.social-icons img {
+    width: 30px;
+    height: 30px;
+}
+
+.footer-bottom {
+    text-align: left;
+    margin-top: 5px; /* ระยะห่างด้านบน */
+    font-size: 0.9rem;
+    padding: 10px 1; /* เพิ่ม padding ด้านบน-ล่างถ้าต้องการ */
+}
+

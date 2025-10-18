@@ -1,0 +1,116 @@
+body {
+    font-family: 'Noto Sans Thai', sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+
+/* ส่วนของ Hero Section */
+.hero-section {
+    background-image: url('image/รูป1.png'); /* ตรวจสอบ path ให้ถูกต้อง */
+    background-size: cover; /* ใช้ cover เพื่อให้รูปภาพเต็มพื้นที่ */
+    background-repeat: no-repeat; /* ไม่ให้รูปภาพซ้ำ */
+    background-position: center; /* ตำแหน่งให้อยู่ตรงกลาง */
+    height: 400px; /* เพิ่มความสูงของ hero section */
+    text-align: center;
+    padding: 50px 0; /* ปรับ padding เพื่อลดระยะห่าง */
+}
+
+
+.hero-section h1 {
+    color: #000;
+    font-size: 3rem;
+    margin: 0;
+}
+
+/* ส่วนของเนื้อหา */
+.content-section {
+    text-align: center;
+    padding: 20px; /* สามารถลดค่า padding ได้ */
+    margin-top: 100px; /* ใช้ negative margin เพื่อลดระยะห่างระหว่าง Hero Section และ Content Section */
+    z-index: 1; /* กำหนด z-index ให้ต่ำกว่า dropdown */
+}
+
+.content-section p {
+    font-size: 1.2rem;
+    color: #000;
+    width: 70%;
+    margin: 0 auto;
+    
+}
+
+.hero-image {
+    width: 100%; /* ทำให้ภาพกว้างเต็มพื้นที่ */
+    height: auto; /* รักษาสัดส่วนภาพ */
+    max-height: 600px; /* ตั้งความสูงสูงสุดเพื่อไม่ให้เกิน */
+    object-fit: cover; /* ทำให้ภาพถูกปรับให้เต็มพื้นที่ */
+    margin-top: -90px; /* ลดค่าขยับรูปขึ้น */
+    margin-bottom: 200; /* ลบระยะห่างด้านล่าง */
+    filter: brightness(90%); /* ปรับความสว่างของภาพ */
+    z-index: 1; /* กำหนด z-index ให้ต่ำกว่า dropdown */
+}
+.hero-section {
+    position: relative; /* เพื่อให้ตำแหน่งของเนื้อหาภายในถูกควบคุม */
+    text-align: center;
+    margin: 0; /* ลบระยะห่างบนและล่าง */
+    height: 480px; /* กำหนดความสูงคงที่ */
+    overflow: hidden; /* ป้องกันไม่ให้มีเนื้อหาเกิน */
+    z-index: 1; /* กำหนด z-index ให้ต่ำกว่า dropdown */
+}
+
+
+.hero-text {
+    position: absolute; /* ทำให้ข้อความอยู่ทับบนภาพ */
+    top: 50%; /* ปรับให้ข้อความอยู่กลางแนวตั้ง */
+    left: 50%; /* วางอยู่ตรงกลางแนวนอน */
+    transform: translate(-50%, -50%); /* ปรับให้ข้อความอยู่กลาง */
+    color: white; /* เปลี่ยนสีตัวอักษรให้เด่น */
+    font-size: 3rem; /* ขยายขนาดตัวอักษร */
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7); /* เพิ่มเงาให้ข้อความ */
+}
+
+.text-container {
+    flex: 1;
+    padding: 20px;
+    border: 2px solid #4CAF50; /* สีกรอบ */
+    border-radius: 10px; /* มุมโค้ง */
+    background-color: rgba(255, 255, 255, 0.9); /* สีพื้นหลังโปร่งแสง */
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2); /* เงาที่เพิ่มความลึก */
+    transition: box-shadow 0.3s ease; /* เพิ่มความนุ่มนวลเมื่อเลื่อนเมาส์ */
+}
+
+.text-container:hover {
+    box-shadow: 0 8px 30px rgba(0, 255, 76, 0.5); /* เงาที่เปลี่ยนเมื่อเมาส์อยู่เหนือ */
+    border-color: #ffc403; /* เปลี่ยนสีกรอบเมื่อเลื่อนเมาส์ */
+}
+
+.additional-content {
+    margin-top: 20px;
+    padding: 20px;
+    background-color: #fff; /* สีพื้นหลังสำหรับเนื้อหาเพิ่มเติม */
+    border: 2px solid #FF9800; /* สีกรอบเพิ่มเติม */
+    border-radius: 10px; /* มุมโค้ง */
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2); /* เงา */
+    transition: box-shadow 0.3s ease; /* เพิ่มความนุ่มนวล */
+}
+
+.additional-content:hover {
+    box-shadow: 0 8px 30px rgba(255, 152, 0, 0.5); /* เงาที่เปลี่ยนเมื่อเลื่อนเมาส์ */
+}
+
+.full-text {
+    text-align: center; /* จัดกลางข้อความในแนวนอน */
+    padding: 20px; /* เพิ่มระยะห่างรอบ ๆ */
+    margin: 0 auto; /* จัดกลางในแนวตั้ง */
+    max-width: 800px; /* กำหนดความกว้างสูงสุดของข้อความ */
+}
+
+footer {
+    text-align: center; /* จัดกลางข้อความในแนวนอน */
+    padding: 10px 0; /* เพิ่มระยะห่างด้านบนและล่าง */
+    background-color: rgba(255, 255, 255, 0.8); /* สีพื้นหลังที่มีความโปร่งใส */
+    position: relative; /* ใช้จัดตำแหน่ง */
+    bottom: 0; /* ตำแหน่งอยู่ที่ด้านล่าง */
+    width: 100%; /* ให้กว้างเต็มหน้า */
+    box-shadow: 0 -2px 5px rgba(0, 0, 0, 0.1); /* เงาเล็กน้อยเพื่อเพิ่มมิติ */
+}
